@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="340" viewBox="0 0 1000 340" role="img">
+<defs><linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6679F8"/><stop offset="1" stop-color="#9B6BFF"/></linearGradient></defs>
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.bar{transform-box:fill-box;transform-origin:50% 100%;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) both,breathe 5s ease-in-out 1.5s infinite alternate}@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}@keyframes breathe{to{filter:brightness(1.25)}}.pc{animation:fade .8s ease both}@keyframes fade{from{opacity:0}to{opacity:1}}.dot{animation:pulse 2.4s ease-in-out infinite alternate}@keyframes pulse{from{opacity:.55}to{opacity:1}}</style>
+<rect width="1000" height="340" rx="22" fill="#131419" stroke="#383C4A" stroke-width="1.5"/>
+<text x="500.0" y="38" text-anchor="middle" font-size="19" font-weight="700" fill="#ECEEF4" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif">How the tutor changes as you level up</text>
+<text x="500.0" y="60" text-anchor="middle" font-size="13" fill="#A0A5B5" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif">Share of English in explanations, and how many suggested replies you get</text>
+<line x1="130" y1="230" x2="950" y2="230" stroke="#383C4A" stroke-width="2"/>
+<rect class="bar" x="145" y="90.0" width="60" height="140.0" rx="9" fill="url(#bar)" style="animation-delay:0.00s"/>
+<text class="pc" x="175" y="80.0" text-anchor="middle" font-size="16" font-weight="700" fill="#ECEEF4" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif" style="animation-delay:0.50s">100%</text>
+<text x="175" y="254" text-anchor="middle" font-size="16" font-weight="600" fill="#8EA3FF" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif">Starter</text>
+<circle class="dot" cx="157" cy="286" r="6" fill="#3ED68C" stroke="#3ED68C" stroke-width="1.6" style="animation-delay:0.00s"/>
+<circle class="dot" cx="175" cy="286" r="6" fill="#3ED68C" stroke="#3ED68C" stroke-width="1.6" style="animation-delay:0.10s"/>
+<circle class="dot" cx="193" cy="286" r="6" fill="#3ED68C" stroke="#3ED68C" stroke-width="1.6" style="animation-delay:0.20s"/>
+<rect class="bar" x="255" y="104.0" width="60" height="126.0" rx="9" fill="url(#bar)" style="animation-delay:0.18s"/>
+<text class="pc" x="285" y="94.0" text-anchor="middle" font-size="16" font-weight="700" fill="#ECEEF4" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif" style="animation-delay:0.68s">90%</text>
+<text x="285" y="254" text-anchor="middle" font-size="16" font-weight="600" fill="#8EA3FF" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif">A1</text>
+<circle class="dot" cx="267" cy="286" r="6" fill="#3ED68C" stroke="#3ED68C" stroke-width="1.6" style="animation-delay:0.18s"/>
+<circle class="dot" cx="285" cy="286" r="6" fill="#3ED68C" stroke="#3ED68C" stroke-width="1.6" style="animation-delay:0.28s"/>
+<circle class="dot" cx="303" cy="286" r="6" fill="#3ED68C" stroke="#3ED68C" stroke-width="1.6" style="animation-delay:0.38s"/>
+<rect class="bar" x="365" y="125.0" width="60" height="105.0" rx="9" fill="url(#bar)" style="animation-delay:0.36s"/>
+<text class="pc" x="395" y="115.0" text-anchor="middle" font-size="16" font-weight="700" fill="#ECEEF4" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif" style="animation-delay:0.86s">75%</text>
+<text x="395" y="254" text-anchor="middle" font-size="16" font-weight="600" fill="#8EA3FF" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif">A2</text>
+<circle class="dot" cx="377" cy="286" r="6" fill="#3ED68C" stroke="#3ED68C" stroke-width="1.6" style="animation-delay:0.36s"/>
+<circle class="dot" cx="395" cy="286" r="6" fill="#3ED68C" stroke="#3ED68C" stroke-width="1.6" style="animation-delay:0.46s"/>
+<circle class="" cx="413" cy="286" r="6" fill="none" stroke="#6B7082" stroke-width="1.6" style="animation-delay:0.56s"/>
+<rect class="bar" x="475" y="160.0" width="60" height="70.0" rx="9" fill="url(#bar)" style="animation-delay:0.54s"/>
+<text class="pc" x="505" y="150.0" text-anchor="middle" font-size="16" font-weight="700" fill="#ECEEF4" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif" style="animation-delay:1.04s">50%</text>
+<text x="505" y="254" text-anchor="middle" font-size="16" font-weight="600" fill="#8EA3FF" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif">B1</text>
+<circle class="dot" cx="487" cy="286" r="6" fill="#3ED68C" stroke="#3ED68C" stroke-width="1.6" style="animation-delay:0.54s"/>
+<circle class="" cx="505" cy="286" r="6" fill="none" stroke="#6B7082" stroke-width="1.6" style="animation-delay:0.64s"/>
+<circle class="" cx="523" cy="286" r="6" fill="none" stroke="#6B7082" stroke-width="1.6" style="animation-delay:0.74s"/>
+<rect class="bar" x="585" y="195.0" width="60" height="35.0" rx="9" fill="url(#bar)" style="animation-delay:0.72s"/>
+<text class="pc" x="615" y="185.0" text-anchor="middle" font-size="16" font-weight="700" fill="#ECEEF4" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif" style="animation-delay:1.22s">25%</text>
+<text x="615" y="254" text-anchor="middle" font-size="16" font-weight="600" fill="#8EA3FF" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif">B2</text>
+<circle class="" cx="597" cy="286" r="6" fill="none" stroke="#6B7082" stroke-width="1.6" style="animation-delay:0.72s"/>
+<circle class="" cx="615" cy="286" r="6" fill="none" stroke="#6B7082" stroke-width="1.6" style="animation-delay:0.82s"/>
+<circle class="" cx="633" cy="286" r="6" fill="none" stroke="#6B7082" stroke-width="1.6" style="animation-delay:0.92s"/>
+<rect class="bar" x="695" y="216.0" width="60" height="14.0" rx="9" fill="url(#bar)" style="animation-delay:0.90s"/>
+<text class="pc" x="725" y="206.0" text-anchor="middle" font-size="16" font-weight="700" fill="#ECEEF4" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif" style="animation-delay:1.40s">10%</text>
+<text x="725" y="254" text-anchor="middle" font-size="16" font-weight="600" fill="#8EA3FF" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif">C1</text>
+<circle class="" cx="707" cy="286" r="6" fill="none" stroke="#6B7082" stroke-width="1.6" style="animation-delay:0.90s"/>
+<circle class="" cx="725" cy="286" r="6" fill="none" stroke="#6B7082" stroke-width="1.6" style="animation-delay:1.00s"/>
+<circle class="" cx="743" cy="286" r="6" fill="none" stroke="#6B7082" stroke-width="1.6" style="animation-delay:1.10s"/>
+<rect x="805" y="227" width="60" height="3" rx="1.5" fill="#3ED68C"/>
+<text class="pc" x="835" y="220.0" text-anchor="middle" font-size="16" font-weight="700" fill="#ECEEF4" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif" style="animation-delay:1.58s">0%</text>
+<text x="835" y="254" text-anchor="middle" font-size="16" font-weight="600" fill="#8EA3FF" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif">C2</text>
+<circle class="" cx="817" cy="286" r="6" fill="none" stroke="#6B7082" stroke-width="1.6" style="animation-delay:1.08s"/>
+<circle class="" cx="835" cy="286" r="6" fill="none" stroke="#6B7082" stroke-width="1.6" style="animation-delay:1.18s"/>
+<circle class="" cx="853" cy="286" r="6" fill="none" stroke="#6B7082" stroke-width="1.6" style="animation-delay:1.28s"/>
+<text x="22" y="160.0" font-size="12" fill="#A0A5B5" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif" transform="rotate(-90 22 160.0)" text-anchor="middle">English in explanations</text>
+<text x="22" y="286" font-size="12" fill="#A0A5B5" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif" dominant-baseline="middle">Replies</text>
+<text x="500.0" y="326" text-anchor="middle" font-size="12" fill="#6B7082" font-family="Inter, 'Segoe UI', 'Noto Sans', 'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft YaHei', Helvetica, Arial, sans-serif">Japanese uses N5-N1 and Chinese uses HSK 1-6 in place of A1-C2. Meanings become tap-to-reveal from B2.</text>
+</svg>
